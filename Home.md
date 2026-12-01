@@ -21,7 +21,7 @@ This Wiki is the complete engineering reference for **`open-mech-component-libra
 | **[[Fresher-to-Pro-Roadmap]]** | Complete 100+ component mastery curriculum | Progressive 6-month roadmap from basic fasteners to full multi-body machines |
 
 ## Companion Repositories & Resources
-* **Engineering Intelligence Book (English & Hindi):** [Engineering-Intelligence-Book](https://github.com)
-* **Cantilever Bracket Open-FEA Pipeline:** [cantilever-bracket-open-fea](https://github.com)
-* **Automotive Suspension FEA & Surrogate Modeling:** [automotive-suspension-fea-surrogate](https://github.com)
+* **Engineering Intelligence Book (English & Hindi):** [Engineering-Intelligence-Book](https://github.com/RAH333/Engineering-Intelligence-Book)
+* **Cantilever Bracket Open-FEA Pipeline:** [cantilever-bracket-open-fea](https://github.com/RAH333/cantilever-bracket-open-fea)
+* **Automotive Suspension FEA & Surrogate Modeling:** [automotive-suspension-fea-surrogate](https://github.com/RAH333/automotive-suspension-fea-surrogate)
 * **Author Portfolio:** [rahul-portfolio-mu-gray.vercel.app](https://rahul-portfolio-mu-gray.vercel.app)
