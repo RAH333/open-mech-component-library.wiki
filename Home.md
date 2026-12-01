@@ -24,4 +24,4 @@ This Wiki is the complete engineering reference for **`open-mech-component-libra
 * **Engineering Intelligence Book (English & Hindi):** [Engineering-Intelligence-Book](https://github.com)
 * **Cantilever Bracket Open-FEA Pipeline:** [cantilever-bracket-open-fea](https://github.com)
 * **Automotive Suspension FEA & Surrogate Modeling:** [automotive-suspension-fea-surrogate](https://github.com)
-* **Author Portfolio:** [rahul-portfolio-mu-gray.vercel.app](https://vercel.app)
+* **Author Portfolio:** [rahul-portfolio-mu-gray.vercel.app](rahul-portfolio-mu-gray.vercel.app)
