@@ -3,7 +3,7 @@ Welcome to the open-mech-component-library wiki!
 # Welcome to the Open Mechanical Component Library Wiki
 
 **Author:** Rahul Saini  
-**Repository:** [RAH333/open-mech-component-library](https://github.com)  
+**Repository:** [RAH333/open-mech-component-library](https://github.com/RAH333/open-mech-component-library)  
 **Tech Stack:** Python • CadQuery • Gmsh • CalculiX
 
 ---
